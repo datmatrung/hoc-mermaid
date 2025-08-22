@@ -1,7 +1,9 @@
-echo "# hoc-mermaid" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin git@github.com:datmatrung/hoc-mermaid.git
-git push -u origin main
+graph TD
+A[Hình chữ nhật]
+B(Hình bo góc)
+C([Hình stadium])
+D[[Hình đặc biệt]]
+E[(Database)]
+F((Hình tròn))
+G{Hình thoi}
+H{{Hình lục giác}}
